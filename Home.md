@@ -17,7 +17,7 @@ Every section is penned independently by different authors **&rarr;**
 | Section             | Author                                                                             |
 |:-------------------:|:----------------------------------------------------------------------------------:|
 | [Sign up / Sign in](https://omegaclassrooms.ga/signin "Sign up / Sign in")   | [Siddhant Vinchurkar](https://github.com/siddhantvinchurkar "Siddhant Vinchurkar") |
-| [Student's dashboard](https://omegaclassrooms.ga/student "Student's dashboard") | [Nikhil Sujit](https://github.com/nik98hil "Nikhil Sujit")                         |
+| [Student's dashboard](https://omegaclassrooms.ga/student "Student's dashboard") | [Nikhil Sujit](https://github.com/nik98hil "Nikhil Sujith")                         |
 | [Teacher's dashboard](https://omegaclassrooms.ga/teacher "Teacher's dashboard") | [Shreyas Harle](https://github.com/Harle11 "Shreyas Harle")                        |
 
 Every action involving the use of our database will be written in [php](https://secure.php.net/ "php") and stored in the [```actions/```](https://github.com/siddhantvinchurkar/Omega/tree/master/actions "Actions") directory. The rest of the project shall be a [progressive web app](https://developers.google.com/web/progressive-web-apps/ "progressive web app") that will use JavaScript to make **```GET```** and **```POST```** requests to the service.
@@ -30,4 +30,4 @@ The backend shall use a LAMP(Linux, Apache, MySQL, PHP) stack running on an [AWS
 
 If you're interested, you can [track this repository's statistical data.](https://hauntinghollows.ga/omegastats/ "track this repository's statistical data")
 
-Developed by [Siddhant Vinchurkar](https://github.com/siddhantvinchurkar "Siddhant Vinchurkar"), [Nikhil Sujit](https://github.com/nik98hil "Nikhil Sujit") and [Shreyas Harle](https://github.com/Harle11 "Shreyas Harle").
+Developed by [Siddhant Vinchurkar](https://github.com/siddhantvinchurkar "Siddhant Vinchurkar"), [Nikhil Sujit](https://github.com/nik98hil "Nikhil Sujith") and [Shreyas Harle](https://github.com/Harle11 "Shreyas Harle").
