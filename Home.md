@@ -30,4 +30,6 @@ The backend shall use a LAMP(Linux, Apache, MySQL, PHP) stack running on an [AWS
 
 If you're interested, you can [track this repository's statistical data.](https://hauntinghollows.ga/omegastats/ "track this repository's statistical data")
 
+A copy of this documentation can also be found [here.](https://omegaclassrooms.ga/docs "Omega Documentation")
+
 Developed by [Siddhant Vinchurkar](https://github.com/siddhantvinchurkar "Siddhant Vinchurkar"), [Nikhil Sujith](https://github.com/nik98hil "Nikhil Sujith") and [Shreyas Harle](https://github.com/Harle11 "Shreyas Harle").
