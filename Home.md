@@ -5,7 +5,7 @@ We're building this collaborative classroom platform for students and faculty of
 
 ## Abstract
 
-With the world being digitised at a fast pace, and with the aim to reduce the use of paper most colleges and universities now are adopting the use of online methods for submission. However, submitting assignments and sharing course resources online are sometimes a bit complicated because of a vast number of tools and ways available online. When there is no standard protocol and place available to submit assignments it becomes convoluted and cluttered for the evaluators and the students. Our project, OMEGA aims to solve this issue be making available a standard way of completing and submitting assignments and sharing of course materials.
+With the world being digitised at a fast pace, and with the aim to reduce the use of paper most colleges and universities now are adopting the use of online methods for submission. However, submitting assignments and sharing course resources online are sometimes a bit complicated because of a vast number of tools and ways available online. When there is no standard protocol and place available to submit assignments it becomes convoluted and cluttered for the evaluators and the students. Our project, Omega aims to solve this issue be making available a standard way of completing and submitting assignments and sharing of course materials.
 
 ## Study of existing system
 
@@ -14,7 +14,11 @@ Students when faced with numerous assignments due within a given time frame loos
 
 ## Study of Proposed System
 
-Our project OMEGA aims to provide a platform to solve the problems mentioned above. It is a platform where students can complete the assignments online and submit them on our app. The app would be able to display the due dates for all the assignments, instructions about how the assignment has to be done and class comments. This would serve as an organiser where the students can track their progress, check due dates and also be able to view their grades once returned by the teacher after being graded. The students would be able to have a standard way and a single destination where they can get their course work done. In addition they would not have to look around for course materials because it would be shared with them on out app. The app would also be able to include plagiarism check and many other features as a future upgrade. OMEGA solves the teachers problems by allowing them to conduct test online and grading those assignments could be done by a program and display a grade sheet which would make the task of the teachers much easier. The inclusion of plagiarism check as a future upgrade would help the teachers to bring the hammer down on plagiarised assignments. It would also help them to manage assignment grading in a much efficient and modular way.
+Our project Omega aims to provide a platform to solve the problems mentioned above. It is a platform where students can complete the assignments online and submit them on our app. The app would be able to display the due dates for all the assignments, instructions about how the assignment has to be done and class comments. This would serve as an organiser where the students can track their progress, check due dates and also be able to view their grades once returned by the teacher after being graded. The students would be able to have a standard way and a single destination where they can get their course work done. In addition they would not have to look around for course materials because it would be shared with them on out app. The app would also be able to include plagiarism check and many other features as a future upgrade. Omega solves the teachers problems by allowing them to conduct test online and grading those assignments could be done by a program and display a grade sheet which would make the task of the teachers much easier. The inclusion of plagiarism check as a future upgrade would help the teachers to bring the hammer down on plagiarised assignments. It would also help them to manage assignment grading in a much efficient and modular way.
+
+## System Requirements
+
+Since Omega is a progressive web app it will work on any device which supports a web browser. It does not require any program to be installed locally on the users system.
 
 ## The road map so far
 
@@ -42,6 +46,18 @@ The backend shall use a LAMP(Linux, Apache, MySQL, PHP) stack running on an [AWS
 [Continuous Integration (CI)](https://en.wikipedia.org/wiki/Continuous_integration "Continuous Integration (CI)") on our server will ensure every commit made to the [master branch](https://github.com/siddhantvinchurkar/Omega/tree/master "master branch") in this repository is automatically deployed and made available world wide.
 
 If you're interested, you can [track this repository's statistical data.](https://hauntinghollows.ga/omegastats/ "track this repository's statistical data")
+
+## Future Enhancements
+
+In the future we plan to include many other features which would improve the robustness of the app so that It can replace the current college website which has information in bits and pieces.
+Some of the planned future enhancements are **&rarr;**
+
+- Plagiarism checker
+- Expanding Omega to include specific requirements of other departments.
+- Real time notifications on the users phone
+- A live virtual boards which would allow the instructor to be able to explain certain concepts which requires writing to be able broadcast a class board and the students would be able to view them remotely.
+- Real time notifications from the college.
+- Integrating college attendance.
 
 A copy of this documentation can also be found [here](https://omegaclassrooms.ga/docs "Omega Documentation").
 
